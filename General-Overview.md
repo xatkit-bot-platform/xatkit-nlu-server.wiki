@@ -17,7 +17,7 @@ The `train` method in [training.py](https://github.com/xatkit-bot-platform/xatki
 
 - Get a list with all the preprocessed training sentences, labelled with their respective intents (which will be the class to predict). A preprocessed training sentence is a training sentence after going through the preprocess pipeline, which includes:
 
-    - If NER is enabled, replacing sentence parameters by their respective entity names (e.g. 'I want to travel from CITY1 to CITY2' => 'I want to travel from CITI_ENTITY to CITY_ENTITY')
+    - If NER is enabled, replacing sentence parameters by their respective entity names (e.g. 'I want to travel from CITY1 to CITY2' => 'I want to travel from CITY_ENTITY to CITY_ENTITY')
 
     - Preprocess the text, typically using a stemmer.
 
