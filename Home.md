@@ -30,21 +30,29 @@ Methods for parsing DSL-to-DTO and DTO-to-DSL objects are included.
 
 Utilities library.
 
+
+
 ## Available endpoints (see [main.py](https://github.com/xatkit-bot-platform/xatkit-nlu-server/blob/master/main.py))
 
 ### /bot/new/
 
 Creates a new Bot
 
+Params: BotRequestDTO
+
 
 ### /bot/{name}/initialize/
 
 Initializes the bot (botdto_to_bot)
 
+Params: BotDTO
+
 
 ### /bot/{name}/train/
 
 Trains the bot
+
+Params: ConfigurationDTO
 
 See training docs
 
@@ -53,8 +61,15 @@ See training docs
 
 Prints bot information
 
+Returns: dict object
+
+
 ### /bot/{name}/predict/
 
 Given a text, the bot predicts the intent and its parameters (entities), if any
+
+Params: PredictRequestDTO
+
+Returns: PredictResultDTO
 
 See predict docs
