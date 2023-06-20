@@ -45,14 +45,14 @@ Params: BotRequestDTO
 
 Initializes the bot (botdto_to_bot)
 
-Params: BotDTO
+Params: name, BotDTO
 
 
 ### /bot/{name}/train/
 
 Trains the bot
 
-Params: ConfigurationDTO
+Params: name, ConfigurationDTO
 
 See training docs
 
@@ -68,7 +68,7 @@ Returns: dict object
 
 Given a text, the bot predicts the intent and its parameters (entities), if any
 
-Params: PredictRequestDTO
+Params: name, PredictRequestDTO
 
 Returns: PredictResultDTO
 
